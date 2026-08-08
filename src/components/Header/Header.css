@@ -1,0 +1,23 @@
+.app-header {
+  /* Replaced @apply with standard CSS positioning */
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #ffffff;
+
+  /* Your layout styles */
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Note: lowercase 'i' for standard CSS */
+  padding: 1rem 7rem;
+
+  /* Your bottom shadow */
+  box-shadow: 0 4px 8px -4px rgba(0, 0, 0, 0.1);
+}
+
+.app-header-content {
+ 
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
